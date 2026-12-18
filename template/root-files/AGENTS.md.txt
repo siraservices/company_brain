@@ -1,0 +1,7 @@
+# {{COMPANY}}
+
+The company brain is in `00_Brain/`. Before answering any question about {{COMPANY}} (what it sells, prices, clients, people, how work gets done), read `00_Brain/README.md`, find the right page in its map, and follow its three rules:
+
+1. Name the page the answer came from.
+2. Say "not in the brain" when it is not there, and add the question to `00_Brain/upkeep/gaps.md`. Do not guess.
+3. Never repeat restricted material. Say where it is kept and stop.

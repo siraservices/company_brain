@@ -1,0 +1,5 @@
+# Kestrel Home Services
+
+The company brain is in `00_Brain/`. Its front page is loaded below. Before answering any question about Kestrel Home Services (what it sells, prices, clients, people, how work gets done), read the page the front page points to and follow the three rules.
+
+@00_Brain/README.md
