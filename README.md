@@ -56,4 +56,8 @@ Each brain carries real questions with answers the owner has checked. A fresh AI
 python -m unittest discover -s scripts -p "test_*.py"
 ```
 
+## License
+
+MIT. Use it for your own company or your clients'. See [LICENSE](LICENSE).
+
 Built by [Sira](https://www.sira.services).
